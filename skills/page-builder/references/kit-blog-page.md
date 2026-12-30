@@ -56,9 +56,10 @@ tying the author to content across the site, clean URL.
    briefly, the article is not thought through yet.
 2. **One H1, no level skipping.** H2 → H3, never H2 → H4.
 3. **Write sections as answers to questions.** Every H2 answers one concrete buyer question. That is
-   how the text lands in AI answers.
+   how the text lands in AI answers. The opening answer names the subject, the audience and the
+   condition, so it stays true when quoted alone.
 4. **At least one comparison table** where the topic allows. A table gets quoted more often than a
-   paragraph.
+   paragraph. Cells hold numbers or conditions, never "high / medium / low"; each row makes sense alone.
 5. **FAQ from real questions**, taken from calls, email and objections. Phrase them the way the client
    phrases them.
 6. **Inline CTAs through the text**, not only at the end. Read about audits → "book an audit".

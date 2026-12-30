@@ -28,6 +28,9 @@ which certifications. It sits here because the next thing the reader decides is 
 recognise themselves within ten seconds. Phrase the section heading as the question the buyer would
 type into a search box or an AI assistant ("How do I get MEP drawings coordinated before the clash
 review?"), and let the next section answer it.
+Close the slot with a visible **"Who this is not for"**: 2–3 concrete cases (size, budget, stage, type of
+task) where the buyer should choose something else, and what. Source: the "who do you *not* sell this
+to" answer in intake block B. It is a different boundary from slot 6, which limits the scope.
 
 **6. What's included — and what isn't** — the artifacts the client receives and can sign off:
 models, drawing sets, reports, access, documentation. Nouns, not adjectives. Then the boundary: what
@@ -77,7 +80,7 @@ This is how a crawler connects the page to entities it already knows.
 
 | Category | Slots |
 |---|---|
-| **Offer clarity** | H1 formula · who this is for · what's included and what isn't · how we work · models and price |
+| **Offer clarity** | H1 formula · who this is for and not for · what's included and what isn't · how we work · models and price |
 | **Trust** | trust strip · why-us with proof · standards and certifications · cases from this service · who performs · quote |
 | **Conversion** | hero action · inline actions · final form · soft alternative · related services |
 | **Search & AI visibility** | breadcrumbs · single H1 · question-shaped H2s with answer-first openers · citable hero asset · FAQ · Service/FAQ/Breadcrumb schema · Organization/Person entities with `sameAs` · clean URL |
@@ -132,9 +135,11 @@ work screenshots?
 8. **Headings as questions, openers as answers.** Where a section answers something the buyer
    would ask, the H2 is that question in their words. The first one or two sentences under it answer
    it directly and stand alone (roughly 40–60 words, with the number if there is one), because that
-   is the passage AI search lifts. Context and nuance follow after the answer. A label like "Our approach"
+   is the passage AI search lifts. Name the service, who it is for and the condition: "For firms under
+   50 people, X takes 3–4 weeks" survives being quoted, "it usually takes a few weeks" does not. Context and nuance follow after the answer. A label like "Our approach"
    gives the crawler nothing to match.
 9. **One primary action plus inline ones.** Read about the process → chance to see an example right there.
+   Repeat the primary action after the cases, after the price table and at the close.
 10. **Internal links:** 2–3 cases from this service, 2 related services, 1–2 articles.
 11. **Mark visuals in the draft:** `[HERO]`, `[TRUST STRIP]`, `[PROCESS]`, `[MODELS TABLE]`,
     `[CASE CARD]`, `[TEAM]`, `[QUOTE]`.
@@ -173,7 +178,7 @@ sitemap, has inbound internal links.
 | `[HERO]` | First screen: headline, one sentence, headline number, action button, and the citable asset (method diagram, own-data chart or short work video) with a one-sentence caption and source |
 | `[TRUST STRIP]` | Row of logos or figures directly under the hero |
 | `[PROCESS]` | Stage diagram with durations, readable on mobile |
-| `[MODELS TABLE]` | Engagement models compared: when it fits, what's included, starting figure |
+| `[MODELS TABLE]` | Engagement models compared: when it fits, what's included, starting figure. Cells hold numbers or conditions, never "high / medium / low" |
 | `[CASE CARD]` | Case card with a number and a link to the full version |
 | `[TEAM]` | Photo, role and experience of the practice lead |
 | `[QUOTE]` | Client pull quote with photo or logo |
@@ -185,10 +190,11 @@ a phone. Alt text on every visual.
 ## Pre-launch checklist
 
 - [ ] H1 follows the formula: service + for whom + outcome
-- [ ] Primary action visible without scrolling
+- [ ] Primary action visible without scrolling, repeated after cases, after price and at the close
 - [ ] Hero carries a citable asset with a caption that states the finding and its source
 - [ ] Trust strip filled with real data
 - [ ] H2s phrased as the buyer's questions where a section answers one; the opener answers it directly
+- [ ] "Who this is not for" visible, with 2–3 concrete cases
 - [ ] "What's included" plus the "what's not included" boundary
 - [ ] Process with stage durations and the client's role
 - [ ] Price: range or floor, anchored to the cost of the problem with a sourced figure

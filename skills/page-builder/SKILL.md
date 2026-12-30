@@ -35,7 +35,7 @@ Install these before running the skill. It still runs without the ones marked **
 | Tool | Used for | Required? | Without it |
 |---|---|---|---|
 | Google Search Console | G-A baseline for an existing URL, 30/90-day reviews (impressions, position) | Required | no baseline and no post-launch review; new pages still get built |
-| Ahrefs or Semrush | cannibalisation check and query research before writing | Recommended | cannibalisation is checked only against the site's own page list |
+| Ahrefs or Semrush | cannibalisation check, query research and the live results snapshot before writing | Recommended | cannibalisation is checked only against the site's own page list; the results snapshot is collected by hand from a live search |
 | Firecrawl (MCP) | reading existing site pages for the blueprint, internal links and proof | Recommended | page inventory and proof are pasted by hand |
 | Lighthouse or PageSpeed Insights | G-T performance and accessibility thresholds | Recommended | the technical gate relies on a manual check |
 | Claude Code | spawning a fresh subagent as the blind judge (G-J) | Recommended | in claude.ai run the judge in a new chat with only the draft and the scorecard |
@@ -54,6 +54,7 @@ Collect before anything else. Ask only for what is missing; never invent answers
 | Search intent | Informational / commercial / transactional — changes structure and CTA |
 | Place in the blueprint | Parent page, cluster, URL, which pages link in |
 | One conversion action | A page with two primary actions has none |
+| Live results snapshot | Top 5–8 ranking URLs for the target query, the type of each page, its H2 outline. Shows which page type wins and what every rival already covers. Pull it live, never from memory; if it cannot be pulled, say so. Campaign landing pages with no search query skip it |
 | Proof available | Cases, numbers, quotes, certifications, named clients |
 | Language | Page language is the reader's language, not the team's |
 | Design system | Client's own tokens; never a generic template |
@@ -61,6 +62,21 @@ Collect before anything else. Ask only for what is missing; never invent answers
 **If there is no Site Blueprint**, stop here. Say plainly: the page has nowhere to live, and
 publishing it produces an orphan. Produce the blueprint (inventory → clusters → URL scheme →
 internal-link map), then resume.
+
+### Light revision — an existing page that mostly works
+
+Use it when the URL, the intent and the offer stay the same and only some sections are weak. If the
+page targets the wrong intent, or most sections fail, run the full pipeline instead.
+
+1. Export the page's top 20 queries from Search Console, last 90 days: clicks, impressions, CTR,
+   position. This is also the G-A baseline.
+2. Collect the H2 outlines of the top 3 ranking competitors for the main query.
+3. Check each section against its Kit slot and the Phase 3 rules. List the ones that fail and why.
+4. Rewrite only those sections. Every verified fact stays as it was; missing proof is marked
+   `[PLACEHOLDER: what is needed]`, never filled in.
+5. Add up to 3 internal links from relevant pages that already get traffic.
+6. Run pass 2b on the rewritten sections, then G-T and G-J on the whole page. Compare clicks and CTR
+   with the baseline after 28 days, then follow Phase 7.
 
 ---
 
@@ -93,6 +109,8 @@ All four must pass. Read `references/gates-and-scorecard.md` for the full checkl
 - [ ] Cannibalisation checked — no existing page already targets these queries
 - [ ] Inbound internal links identified — which existing pages will link here
 - [ ] Search Console baseline captured if the URL already existed
+- [ ] Live results snapshot taken, and the chosen page type matches what ranks (or the mismatch is a
+      recorded decision)
 
 Failing G-A costs the entire writing cycle. A page that duplicates an existing one does not just
 underperform; it drags down the page it duplicates.
@@ -124,7 +142,9 @@ proceed to Phase 4.
 **3. Search and AI visibility.** Primary query in H1 and the first 100 words. One H1, no skipped
 heading levels. FAQ block built from real objections, phrased the way a human asks. Comparison tables
 where the topic allows — structured data is what AI search quotes. Where a section answers a buyer
-question, the H2 is that question and the first sentences answer it on their own. The hero carries a
+question, the H2 is that question and the first sentences answer it on their own: they name the
+service, who it is for and the condition under which the answer holds, so the passage stays true when
+quoted without the page. Table cells carry numbers or conditions, never "high / medium / low". The hero carries a
 citable asset (own diagram, own data, real work) with a captioned finding. Schema per the Kit,
 including the entity layer: Organization and the practice lead as `Person`, both with `sameAs`.
 Clean URL.
@@ -138,8 +158,9 @@ phone. Tables and diagrams scroll inside their own container.
 The reference carries the full checklist and the split between what the design system decides and
 what this pass decides. No other skill is needed for it.
 
-**5. Conversion.** One primary action, visible without scrolling. Inline actions contextual to their
-section. A soft alternative for readers not ready to talk — a checklist, a sample of work, a
+**5. Conversion.** One primary action, visible without scrolling. Repeat that same action where the
+reader has just seen proof: after the cases, after the price table, at the close. No selling inside
+tables or FAQ answers. Inline actions stay contextual to their section. A soft alternative for readers not ready to talk — a checklist, a sample of work, a
 teardown. Short form. Analytics events on view, start, submit, and contact clicks.
 
 **6. Technical.** Indexable, in the sitemap, canonical correct, valid schema, images optimised, page

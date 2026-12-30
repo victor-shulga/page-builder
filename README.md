@@ -25,7 +25,8 @@ Intake → Route to Kit → G-A gate → Build → G-T gate → G-J blind judge 
 
 1. **Intake** — page type, reader, intent, place in the blueprint, one conversion action, available proof.
 2. **Route** — picks the Page Kit for that type and loads only that Kit.
-3. **G-A · architecture gate** — placement, cannibalisation, inbound links, Search Console baseline.
+3. **G-A · architecture gate** — placement, cannibalisation, inbound links, Search Console baseline,
+   a live snapshot of what already ranks.
    Runs *before* a word is written, because a duplicate page drags down the page it duplicates.
 4. **Build** — structure, then copy, a separate humanisation pass, search/AI visibility, UI/UX,
    conversion and technical passes.
@@ -37,6 +38,9 @@ Intake → Route to Kit → G-A gate → Build → G-T gate → G-J blind judge 
    blockers-first TODO, the CMS split and the assets, with every unfinished thing visibly
    unfinished. See `references/handoff-kit.md`.
 8. **Review** — 30 and 90 days against the baseline.
+
+An existing page that mostly works takes the **light revision** route: top 20 queries, competitor
+outlines, rewrite only the sections that fail, then the same final gates.
 
 ## Two passes worth calling out
 
@@ -57,7 +61,7 @@ technical checklist, a designer brief and a pre-launch checklist.
 
 | Kit | Builds | Distinctive rule |
 |---|---|---|
-| **Service Page** | The page that turns traffic into an enquiry | 16 slots. The boundary ("what's *not* included") and a price — at least a range, anchored to the cost of the problem — are mandatory. AI-visibility layer: question-shaped H2s, a citable hero asset, Organization/Person entities |
+| **Service Page** | The page that turns traffic into an enquiry | 16 slots. The boundary ("what's *not* included"), a visible "who this is not for" and a price — at least a range, anchored to the cost of the problem — are mandatory. AI-visibility layer: question-shaped H2s, a citable hero asset, Organization/Person entities |
 | **Industry Page** | The same service in one vertical's language | Opens with **G-I**: no page at all without 2 cases from that vertical, plus the **60% uniqueness rule** |
 | **Case Study** | One project, one number, one narrative | No number in the headline means the case is not ready |
 | **Blog Page** | Articles, guides, comparisons, hubs | Built for AI search: TL;DR, comparison tables, FAQ schema, visible updated date |

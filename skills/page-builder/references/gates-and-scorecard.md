@@ -39,6 +39,9 @@ Runs for every page type.
       page with no inbound link is invisible.
 - [ ] **Baseline captured** in Search Console if the URL already existed — impressions, position,
       clicks. Without a baseline the 90-day review cannot say whether the rewrite helped.
+- [ ] **Live results snapshot taken.** Top 5–8 ranking URLs, page types, H2 outlines. If the results
+      are all comparisons and the plan is a service page, settle that before writing. Campaign landing
+      pages with no search query are exempt.
 
 **Why this gate is first:** a page that duplicates an existing one costs the entire writing cycle and
 also drags down the page it duplicates. Rewriting after publication is more expensive than deciding
@@ -171,7 +174,7 @@ met on some sections and missed on others.
 | Points | Check |
 |---|---|
 | 3 | Primary query in the H1 and the first 100 words; one H1, no skipped heading levels |
-| 4 | Where a section answers a buyer question, its H2 is that question, and the first one or two sentences answer it on their own, with the number when there is one |
+| 4 | Where a section answers a buyer question, its H2 is that question, and the first one or two sentences answer it on their own, naming the service, the audience and the condition, with the number when there is one |
 | 3 | Hero carries a citable asset (method diagram, own-data chart, short work video) with a caption stating the finding and its source; stock imagery scores 0 here |
 | 3 | FAQ built from real objections, with FAQPage schema |
 | 2 | Entity layer: Organization with `@id` and `sameAs`, practice-lead `Person` with `sameAs`, `Service.provider` pointing at the Organization |
